@@ -1,18 +1,18 @@
 {
   "current": {
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02T08:03:11.332Z",
-    "source": "gold-bd.com + goldbd.org + goldr.org",
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03T10:07:49.969Z",
+    "source": "goldpricebd.bd + gold-bd.com + goldbd.org + goldr.org",
     "official": false,
     "perBhori": {
-      "k22": 199454,
-      "k21": 190473,
-      "k18": 163646,
-      "trad": 133378
+      "k22": 202604,
+      "k21": 193506,
+      "k18": 166212,
+      "trad": 135477
     },
     "ref": {
-      "usd": 3613.300049,
-      "fx": 125.670408
+      "usd": 3713.689941,
+      "fx": 125.23436
     }
   },
   "history": [
@@ -95,6 +95,10 @@
     {
       "date": "2026-12-02",
       "k22": 199454
+    },
+    {
+      "date": "2026-12-03",
+      "k22": 202604
     }
   ]
 }
